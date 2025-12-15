@@ -1,0 +1,21 @@
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+shap>=0.44.0
+streamlit>=1.28.0
+plotly>=5.18.0
+imbalanced-learn>=0.11.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+scipy>=1.11.0
+openpyxl>=3.1.0
+python-pptx>=0.6.21  # PowerPoint generation
+Pillow>=10.0.0  # Image processing for slides
+# New dependencies for improvements
+pandera>=0.17.0  # Data contracts & schema validation
+ortools>=9.7.0  # Optimization solver for prescriptions
+PuLP>=2.7.0  # Alternative LP solver
+pytest>=7.4.0  # Unit testing framework
+joblib>=1.3.0  # Model persistence
